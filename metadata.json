@@ -1,0 +1,6 @@
+
+{
+  "name": "NetPulse IP & Subnet Engineer",
+  "description": "A high-performance IP subnet calculator for professional network engineering. Calculate network ranges, broadcast addresses, and visualize binary address space.",
+  "requestFramePermissions": []
+}
